@@ -10,12 +10,12 @@
     <licence>agpl</licence>
     <author mail="eID-Login@ecsec.de" homepage="https://ecsec.de">ecsec GmbH</author>
     <documentation>
-        <user>https://eID.services/eidlogin/nextcloud/userdocs?lang=en</user>
-        <admin>https://eID.services/eidlogin/nextcloud/admindocs?lang=en</admin>
-        <developer>https://eID.services/eidlogin/nextcloud/devdocs?lang=en</developer>
+          <user>https://www.eid.services/en/help.html</user>
+          <admin>https://www.eid.services/en/help.html</admin>
+          <developer>https://github.com/eid-login/eid-login-nextcloud</developer>
     </documentation>
-    <website>https://eID.services/eidlogin/nextcloud</website>
-    <bugs>https://eID.services/eidlogin/nextcloud/bugs</bugs>
+    <website>https://www.eid.services/eid-login.html</website>
+    <bugs>https://github.com/eid-login/eid-login-nextcloud/issues</bugs>
     <screenshot>https://eID.services/assets/img/Title-Nextcloud-de.png</screenshot>
     <screenshot>https://eID.services/assets/img/nextcloud-appstore/Login-Nextcloud-de.png</screenshot>
     <screenshot>https://eID.services/assets/img/nextcloud-appstore/Wizard-Nextcloud-de.png</screenshot>

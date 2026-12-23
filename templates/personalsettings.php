@@ -3,9 +3,9 @@
 /** @var $_ array */
 script('eidlogin', 'eidlogin-personalsettings');
 style('eidlogin', 'eidlogin-personalsettings');
-$faqURL = "https://eid.services/eidlogin/nextcloud/userdocs?lang=en";
+$faqURL = "https://www.eid.services/en/help.html";
 if ($l->getLanguageCode() !== "en") {
-	$faqURL = "https://eid.services/eidlogin/nextcloud/userdocs?lang=de";
+    $faqURL = "https://www.eid.services/help.html";
 }
 ?>
 <div class="section">
